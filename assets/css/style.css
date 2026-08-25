@@ -63,6 +63,55 @@ img {
     box-shadow: -6px 6px 0 0 var(--color-brand);
 }
 
+.thesis-banner {
+    background: linear-gradient(135deg, var(--color-brand) 0%, var(--color-brand2) 100%);
+    color: var(--color-base);
+    box-shadow: 0 0 30px #e0f78055;
+    animation: thesis-glow 3s ease-in-out infinite;
+}
+
+.thesis-banner h3 {
+    color: var(--color-base);
+    font-weight: 700;
+}
+
+.thesis-badge {
+    display: inline-block;
+    background: var(--color-base);
+    color: var(--color-brand);
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    border-radius: 100px;
+}
+
+.btn-thesis {
+    display: inline-block;
+    background: var(--color-base);
+    color: var(--color-brand);
+    font-weight: 700;
+    padding: 12px 28px;
+    border-radius: 100px;
+    border: 2px solid var(--color-base);
+    transition: all 0.3s;
+}
+
+.btn-thesis:hover {
+    background: transparent;
+    color: var(--color-base);
+}
+
+@keyframes thesis-glow {
+    0%, 100% {
+        box-shadow: 0 0 20px #e0f78055;
+    }
+    50% {
+        box-shadow: 0 0 40px #e0f780aa;
+    }
+}
+
 /* SERVICES: make service cards equal height and layout consistent
    Scoped to the services cards row only so header/intro rows keep normal flow */
 #services .row.gy-4 > [class*="col-"] {
