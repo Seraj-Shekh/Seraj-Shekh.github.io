@@ -3,669 +3,820 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Seraj Shekh Website</title>
-    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
-    <link rel="stylesheet" href="./assets/css/aos.css">
-    <link rel="stylesheet" href="./assets/css/line-awesome.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Seraj Shekh | Software Developer, Systems &amp; AI | Oulu, Finland</title>
+    <meta name="description"
+        content="Seraj Shekh is a Software Developer based in Oulu, Finland, specializing in full-stack development, Python, TypeScript, API integrations and AI-driven solutions.">
+    <meta name="author" content="Seraj Shekh">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://serajshekh.com/">
+    <meta name="theme-color" content="#101828">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="Seraj Shekh">
+    <meta property="og:url" content="https://serajshekh.com/">
+    <meta property="og:title" content="Seraj Shekh | Software Developer, Systems &amp; AI">
+    <meta property="og:description"
+        content="Software Developer in Oulu, Finland building web and mobile applications, backend services, API integrations and data-driven solutions.">
+    <meta property="og:image" content="https://serajshekh.com/assets/images/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Seraj Shekh — Software Developer | Systems & AI — Oulu, Finland">
+    <meta property="og:locale" content="en_US">
+    <meta property="profile:first_name" content="Seraj">
+    <meta property="profile:last_name" content="Shekh">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Seraj Shekh | Software Developer, Systems &amp; AI">
+    <meta name="twitter:description"
+        content="Software Developer in Oulu, Finland building web and mobile applications, backend services, API integrations and data-driven solutions.">
+    <meta name="twitter:image" content="https://serajshekh.com/assets/images/og-image.png">
+
+    <!-- Icons -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
+    <link rel="stylesheet" media="print" onload="this.media='all'"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
+    <noscript><link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap"></noscript>
+
+    <link rel="preload" as="image" href="./assets/images/seraj-shekh.webp" type="image/webp">
     <link rel="stylesheet" href="./assets/css/style.css">
+    <script>document.documentElement.classList.add('js');</script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Person",
+                "@id": "https://serajshekh.com/#person",
+                "name": "Seraj Shekh",
+                "givenName": "Seraj",
+                "familyName": "Shekh",
+                "jobTitle": "Software Developer",
+                "description": "Software Developer based in Oulu, Finland, building web and mobile applications, backend services, API integrations and data-driven solutions.",
+                "url": "https://serajshekh.com/",
+                "image": "https://serajshekh.com/assets/images/seraj-shekh.jpg",
+                "email": "mailto:shekhseraj1436@gmail.com",
+                "telephone": "+358417269187",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Oulu",
+                    "addressCountry": "FI"
+                },
+                "alumniOf": {
+                    "@type": "CollegeOrUniversity",
+                    "name": "Oulu University of Applied Sciences",
+                    "alternateName": "OAMK",
+                    "url": "https://www.oamk.fi/"
+                },
+                "hasCredential": {
+                    "@type": "EducationalOccupationalCredential",
+                    "credentialCategory": "degree",
+                    "name": "Bachelor of Engineering, Information Technology",
+                    "recognizedBy": {
+                        "@type": "CollegeOrUniversity",
+                        "name": "Oulu University of Applied Sciences"
+                    }
+                },
+                "award": "Qt;Athon 2025 Finalist — Qt Group",
+                "knowsAbout": ["Software development", "Full-stack web development", "Backend development",
+                    "REST APIs", "API integrations", "Python", "JavaScript", "TypeScript", "React", "Next.js",
+                    "React Native", "Node.js", "Express", "FastAPI", "PostgreSQL", "MySQL", "SQLite",
+                    "Microsoft Azure", "Docker", "ESP32", "Raspberry Pi", "Time-series anomaly detection",
+                    "LLM-assisted interpretation"],
+                "sameAs": [
+                    "https://www.linkedin.com/in/seraj-shekh/",
+                    "https://github.com/Seraj-Shekh"
+                ]
+            },
+            {
+                "@type": "WebSite",
+                "@id": "https://serajshekh.com/#website",
+                "url": "https://serajshekh.com/",
+                "name": "Seraj Shekh",
+                "inLanguage": "en",
+                "publisher": { "@id": "https://serajshekh.com/#person" }
+            },
+            {
+                "@type": "ProfilePage",
+                "@id": "https://serajshekh.com/#profilepage",
+                "url": "https://serajshekh.com/",
+                "name": "Seraj Shekh | Software Developer, Systems & AI | Oulu, Finland",
+                "isPartOf": { "@id": "https://serajshekh.com/#website" },
+                "mainEntity": { "@id": "https://serajshekh.com/#person" }
+            }
+        ]
+    }
+    </script>
 </head>
 
-<body data-bs-spy="scroll" data-bs-target=".navbar">
+<body>
 
-    <!-- NAVBAR -->
-    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
-        <div class="container flex-lg-column">
-            <a class="navbar-brand mx-lg-auto mb-lg-4" href="#">
-                <span class="h3 fw-bold d-block d-lg-none">Seraj Shekh</span>
-                <img src="./assets/images/frontface11.jpeg" class="d-none d-lg-block rounded-circle" alt="">
+    <!-- ICON SPRITE (stroke icons, 24x24) -->
+    <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+        <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></symbol>
+        <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+        <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+        <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"/></symbol>
+        <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+        <symbol id="i-external" viewBox="0 0 24 24"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+        <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></symbol>
+        <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+        <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 6-6"/></symbol>
+        <symbol id="i-plug" viewBox="0 0 24 24"><path d="M12 22v-5M9 8V2M15 8V2M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/></symbol>
+        <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></symbol>
+        <symbol id="i-layout" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></symbol>
+        <symbol id="i-server" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><path d="M6 6h.01M6 18h.01"/></symbol>
+        <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.9 5.8L20 10.7l-6.1 1.9L12 18.4l-1.9-5.8L4 10.7l6.1-1.9Z"/><path d="M19 3v4M21 5h-4"/></symbol>
+        <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></symbol>
+        <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></symbol>
+        <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+        <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+        <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    </svg>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="site-header" id="top">
+        <nav class="nav container" aria-label="Main">
+            <a class="brand" href="#home">
+                <span class="brand-mark" aria-hidden="true">SS</span>
+                <span class="brand-name">Seraj Shekh</span>
             </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu"
+                aria-label="Open menu">
+                <svg class="icon" aria-hidden="true"><use href="#i-menu" /></svg>
             </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto flex-lg-column text-lg-center">
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact" class="nav-cta">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-                    <li class="nav-item">
-                        <a class="nav-link" href="#home">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#thesis">Thesis</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#services">Services</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#skills">Skills</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#projects">Projects</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#about">Education & Experience</a>
-                    </li>
+    <main id="main">
 
-                    <li class="nav-item">
-                        <a class="nav-link" href="#blog">Blog</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#contact">Contact</a>
-                    </li>
-
-                </ul>
-            </div>
-        </div>
-    </nav>
-    <!-- //NAVBAR -->
-
-    <!-- CONTENT WRAPPER -->
-    <div id="content-wrapper">
-
-        <!-- HOME -->
-        <section id="home" class="full-height px-lg-5">
-
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-10">
-                        <h1 class="display-4 fw-bold" data-aos="fade-up">I'M A <span class="text-brand">FULL-STACK
-                                SOFTWARE DEVELOPER</span> FROM OULU, FINLAND</h1>
-                        <p class="lead mt-2 mb-4" data-aos="fade-up" data-aos-delay="300">Full-Stack Software Developer
-                            with hands-on experience building cross-platform mobile applications and RESTful backend
-                            services. Proficient in JavaScript/TypeScript ecosystems (React, React Native, Node.js) and
-                            Python. Finalist at Qt;Athon 2025, an international coding competition. Currently finishing
-                            my Bachelor's degree in Information Technology at Oulu University of Applied Sciences.</p>
-                        <div data-aos="fade-up" data-aos-delay="600">
-                            <a href="#projects" class="btn btn-brand me-2 mb-2">Explore My Work</a>
-                            <a href="./assets/Shekh_Seraj_CV.pdf" download class="btn btn-brand me-2 mb-2">Download my
-                                CV</a>
-                            <a href="callto:+358 417269187" class="btn btn-brand mb-2">Call: +358 417269187</a>
-                        </div>
+        <!-- HERO -->
+        <section id="home" class="hero" aria-labelledby="hero-title">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow eyebrow-light">Seraj Shekh · Software Developer | Systems &amp; AI</p>
+                    <h1 id="hero-title">Building software, connecting systems &amp; exploring AI.</h1>
+                    <p class="hero-lead">I'm Seraj, a Software Developer based in Oulu, Finland, with a Bachelor's
+                        degree in Information Technology. I build web and mobile applications, backend services and
+                        API integrations, with a growing focus on AI, data-driven solutions and intelligent systems.</p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">View My Projects
+                            <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg></a>
+                        <a href="./assets/Shekh_Seraj_CV.pdf" class="btn btn-ghost" target="_blank" rel="noopener"
+                            download="Seraj_Shekh_CV.pdf">
+                            <svg class="icon" aria-hidden="true"><use href="#i-download" /></svg> Download CV
+                            <span class="visually-hidden">(PDF)</span></a>
+                    </div>
+                    <div class="hero-meta">
+                        <span class="meta-item"><svg class="icon" aria-hidden="true"><use href="#i-pin" /></svg>
+                            Oulu, Finland</span>
+                        <a class="meta-item" href="https://www.linkedin.com/in/seraj-shekh/" target="_blank"
+                            rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-linkedin" /></svg>
+                            LinkedIn</a>
+                        <a class="meta-item" href="https://github.com/Seraj-Shekh" target="_blank" rel="noopener"><svg
+                                class="icon" aria-hidden="true"><use href="#i-github" /></svg> GitHub</a>
+                        <a class="meta-item meta-link" href="#contact">Let's Work Together
+                            <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg></a>
                     </div>
                 </div>
-            </div>
-
-        </section>
-        <!-- //HOME -->
-
-        <!-- THESIS HIGHLIGHT -->
-        <section id="thesis" class="px-lg-5">
-            <div class="container">
-                <div class="thesis-banner rounded-4 p-4 p-lg-5" data-aos="fade-up">
-                    <div class="row align-items-center gy-3">
-                        <div class="col-lg-9">
-                            <span class="thesis-badge">Bachelor's Thesis</span>
-                            <h3 class="mt-3 mb-2">Anomaly Detection in Environmental Time-Series Data with
-                                LLM-Assisted Interpretation for Forest Fire Early Warning</h3>
-                            <p class="mb-0">Oulu University of Applied Sciences (OAMK), 2026</p>
-                        </div>
-                        <div class="col-lg-3 text-lg-end">
-                            <a href="https://urn.fi/URN:NBN:fi:amk-2026082026406" target="_blank" rel="noopener"
-                                class="btn btn-thesis">Read Thesis</a>
-                        </div>
+                <div class="hero-visual">
+                    <picture>
+                        <source srcset="./assets/images/seraj-shekh.webp" type="image/webp">
+                        <img src="./assets/images/seraj-shekh.jpg" width="400" height="400" class="hero-photo"
+                            alt="Portrait of Seraj Shekh" fetchpriority="high">
+                    </picture>
+                    <div class="hero-card" aria-hidden="true">
+                        <span class="dot"></span> B.Eng. IT · OAMK · 2026
                     </div>
                 </div>
             </div>
         </section>
-        <!-- //THESIS HIGHLIGHT -->
-
-        <!-- SERVICES -->
-        <section id="services" class="full-height px-lg-5">
-            <div class="container">
-
-                <div class="row pb-4" data-aos="fade-up">
-                    <div class="col-lg-8">
-                        <h6 class="text-brand">SERVICES</h6>
-                        <h1>Services That I Provide</h1>
-                    </div>
-                </div>
-
-                <div class="row gy-4">
-
-                    <div class="col-md-4" data-aos="fade-up">
-                        <div class="service p-4 bg-base rounded-4 shadow-effect">
-                            <div class="iconbox rounded-4">
-                                <i class="las la-feather"></i>
-                            </div>
-                            <h5 class="mt-4 mb-2">UX Design</h5>
-                            <p>I specialize in creating intuitive and engaging experiences tailored to the audience.</p>
-
-                        </div>
-                    </div>
-
-                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
-                        <div class="service p-4 bg-base rounded-4 shadow-effect">
-                            <div class="iconbox rounded-4">
-                                <i class="las la-pencil-ruler"></i>
-                            </div>
-                            <h5 class="mt-4 mb-2">UI Design</h5>
-                            <p> I craft pixel-perfect designs that enhance usability and brand identity across various
-                                platforms.</p>
-
-                        </div>
-                    </div>
-
-                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="600">
-                        <div class="service p-4 bg-base rounded-4 shadow-effect">
-                            <div class="iconbox rounded-4">
-                                <i class="las la-laptop-code"></i>
-                            </div>
-                            <h5 class="mt-4 mb-2">Web Development</h5>
-                            <p> I specialize in responsive web design techniques, optimizing layouts and interactions to
-                                provide consistent functionality and aesthetic appeal on desktops, tablets, and
-                                smartphones.</p>
-
-                        </div>
-                    </div>
-
-                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="900">
-                        <div class="service p-4 bg-base rounded-4 shadow-effect">
-                            <div class="iconbox rounded-4">
-                                <i class="las la-mobile-alt"></i>
-                            </div>
-                            <h5 class="mt-4 mb-2">Application Development</h5>
-                            <p>Building native and cross-platform mobile and desktop applications using Java,
-                                Kotlin, and React Native, with backend integration and deployment support.</p>
-
-                        </div>
-                    </div>
-
-                </div>
-
-            </div>
-        </section>
-        <!-- SERVICES -->
-
-        <!-- SKILLS -->
-        <section id="skills" class="full-height px-lg-5">
-            <div class="container skillscontainer">
-                <div class="row pb-4" data-aos="fade-up">
-                    <div class="col-lg-8">
-                        <h6 class="text-brand">Skills</h6>
-                        <h1>My Skills</h1>
-                    </div>
-                </div>
-                <ul>
-                    <li>
-                        <h3>HTML5</h3><span class="bar"><span class="html"></span></span>
-                    </li>
-                    <li>
-                        <h3>CSS3</h3><span class="bar"><span class="css"></span></span>
-                    </li>
-                    <li>
-                        <h3>JavaScript (ES6+) / TypeScript</h3><span class="bar"><span class="JavaScript"></span></span>
-                    </li>
-                    <li>
-                        <h3>QML</h3><span class="bar"><span class="qml"></span></span>
-                    </li>
-                    <li>
-                        <h3>React.js, Next.js</h3><span class="bar"><span class="JavaScript"></span></span>
-                    </li>
-                    <li>
-                        <h3>Node.js, Express.js</h3><span class="bar"><span class="nodejs"></span></span>
-                    </li>
-                    <li>
-                        <h3>Python / FastAPI</h3><span class="bar"><span class="python"></span></span>
-                    </li>
-                    <li>
-                        <h3>MicroPython</h3><span class="bar"><span class="python"></span></span>
-                    </li>
-                    <li>
-                        <h3>Java</h3><span class="bar"><span class="java"></span></span>
-                    </li>
-                    <li>
-                        <h3>Kotlin</h3><span class="bar"><span class="kotlin"></span></span>
-                    </li>
-                    <li>
-                        <h3>React Native / Expo</h3><span class="bar"><span class="react-native"></span></span>
-                    </li>
-                    <li>
-                        <h3>Microsoft Azure</h3><span class="bar"><span class="microsoft-azure"></span></span>
-                    </li>
-                    <li>
-                        <h3>Docker</h3><span class="bar"><span class="docker"></span></span>
-                    </li>
-                    <li>
-                        <h3>ESP32 / Raspberry Pi</h3><span class="bar"><span class="wireshark"></span></span>
-                    </li>
-                    <li>
-                        <h3>Wireshark</h3><span class="bar"><span class="wireshark"></span></span>
-                    </li>
-                    <li>
-                        <h3>REST API Design</h3><span class="bar"><span class="restapi"></span></span>
-                    </li>
-                    <li>
-                        <h3>Database Management (PostgreSQL, MySQL, SQLite)</h3><span class="bar"><span
-                                class="database"></span></span>
-                    </li>
-                    <li>
-                        <h3>Operating Systems (Windows, Linux)</h3><span class="bar"><span
-                                class="Operatingsystems"></span></span>
-                    </li>
-
-                    <li>
-                        <h3>Version Control (Git)</h3><span class="bar"><span class="versioncontrol"></span></span>
-                    </li>
-
-
-
-                </ul>
-            </div>
-        </section>
-
-        <!-- //REVIEWS -->
-
-        <!-- WORK -->
-        <section id="projects" class="full-height px-lg-5">
-            <div class="container">
-
-                <div class="row pb-4" data-aos="fade-up">
-                    <div class="col-lg-8">
-                        <h6 class="text-brand">PROJECTS</h6>
-                        <h1>My Recent Projects</h1>
-                    </div>
-                </div>
-
-                <div class="row gy-4">
-                    <div class="col-md-6" data-aos="fade-up">
-                        <div class="card-custom rounded-4 bg-base shadow-effect">
-                            <div class="card-custom-image rounded-4">
-                                <img class="rounded-4" src="./assets/images/project-helios.png" alt="">
-                            </div>
-                            <div class="card-custom-content p-4">
-                                <h4> Helios - Suit Monitoring System (SMS)</h4>
-                                <p>Helios SMS is an advanced spacesuit telemetry monitoring and mission management
-                                    system designed for space exploration missions. Built with Python and PySide6/Qt and
-                                    QML, it provides real-time monitoring of spacesuit vitals, mission tracking, and
-                                    safety alert management</p>
-                                <a href="https://github.com/suheda-snr/helios_sms"
-                                    target="_blank" class="link-custom">View</a>
-                            </div>
-                        </div>
-                    </div>
-
-
-                    <div class="col-md-6" data-aos="fade-up">
-                        <div class="card-custom rounded-4 bg-base shadow-effect">
-                            <div class="card-custom-image rounded-4">
-                                <img class="rounded-4" src="./assets/images/project-1A.png" alt="">
-                            </div>
-                            <div class="card-custom-content p-4">
-                                <h4>CleanSync</h4>
-                                <p>CleanSync is a clean, modern Android application built with Kotlin and Jetpack
-                                    Compose, focused on providing smooth user management, booking functionality,
-                                    notification handling, and theme customization.</p>
-                                <a href="https://github.com/Mobile-Development-Project-Group-22/CleanSync"
-                                    target="_blank" class="link-custom">View</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-6" data-aos="fade-up">
-                        <div class="card-custom rounded-4 bg-base shadow-effect">
-                            <div class="card-custom-image rounded-4">
-                                <img class="rounded-4" src="./assets/images/project-1B.png" alt="">
-                            </div>
-                            <div class="card-custom-content p-4">
-                                <h4>NordFlix</h4>
-                                <p>NordFlix is a feature-rich web app for discovering movies and TV series with search,
-                                    showtimes, reviews, favorites, and social groups. Built with React, Node/Express,
-                                    and PostgreSQL, integrating TMDB & Finnkino. Deployed on Azure/Render with Supabase
-                                    for real-time data.</p>
-                                <a href="https://green-bay-0f0301810.4.azurestaticapps.net/" target="_blank"
-                                    class="link-custom">View</a>
-                            </div>
-                        </div>
-                    </div>
-
-
-                    <div class="col-md-6" data-aos="fade-up">
-                        <div class="card-custom rounded-4 bg-base shadow-effect">
-                            <div class="card-custom-image rounded-4">
-                                <img class="rounded-4" src="./assets/images/project-1.png" alt="">
-                            </div>
-                            <div class="card-custom-content p-4">
-                                <h4>E-commerce website for Second hand products</h4>
-                                <p>Designed and implemented a fully responsive and feature-rich e-commerce platform for
-                                    buying and selling second-hand products.</p>
-                                <a href="https://github.com/Seraj-Shekh/Project-Ostaa" target="_blank"
-                                    class="link-custom">View</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
-                        <div class="card-custom rounded-4 bg-base shadow-effect">
-                            <div class="card-custom-image rounded-4">
-                                <img class="rounded-4" src="./assets/images/project-2.png" alt="">
-                            </div>
-                            <div class="card-custom-content p-4">
-                                <h4>Tic Tac Toe Game</h4>
-                                <p>Crafted an engaging and interactive Tic Tac Toe game, featuring smooth gameplay,
-                                    responsive design, and intuitive user interface for an enjoyable gaming experience
-                                </p>
-                                <a href="https://seraj-tic-tac-toe.netlify.app/" target="_blank"
-                                    class="link-custom">Play</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-6" data-aos="fade-up">
-                        <div class="card-custom rounded-4 bg-base shadow-effect">
-                            <div class="card-custom-image rounded-4">
-                                <img class="rounded-4" src="./assets/images/project-3.png" alt="">
-                            </div>
-                            <div class="card-custom-content p-4">
-                                <h4>Rock Paper Scissors game</h4>
-                                <p>Crafted an engaging rock-paper-scissors game with a sleek user interface,
-                                    demonstrating proficiency in front-end web development.</p>
-                                <a href="https://seraj-rock-paper-scissors-game.netlify.app/" target="_blank"
-                                    class="link-custom">Play</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
-                        <div class="card-custom rounded-4 bg-base shadow-effect">
-                            <div class="card-custom-image rounded-4">
-                                <img class="rounded-4" src="./assets/images/project-4.png" alt="">
-                            </div>
-                            <div class="card-custom-content p-4">
-                                <h4>Calculator</h4>
-                                <p>Built a fully functional web-based calculator with a user-friendly interface.</p>
-                                <a href="https://seraj-calculator.netlify.app/" target="_blank"
-                                    class="link-custom">View</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
-                        <div class="card-custom rounded-4 bg-base shadow-effect">
-                            <div class="card-custom-image rounded-4">
-                                <img class="rounded-4" src="./assets/images/project-5.png" alt="">
-                            </div>
-                            <div class="card-custom-content p-4">
-                                <h4>Number Guessing Game</h4>
-                                <p>Developed an simple interactive number guessing game with a minimalist design.</p>
-                                <a href="https://seraj-number-guessing-game.netlify.app/" target="_blank"
-                                    class="link-custom">Play</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
-                        <div class="card-custom rounded-4 bg-base shadow-effect">
-                            <div class="card-custom-image rounded-4">
-                                <img class="rounded-4" src="./assets/images/project-6.png" alt="">
-                            </div>
-                            <div class="card-custom-content p-4">
-                                <h4>Countdown Timer</h4>
-                                <p>Created a countdown timer tool that calculates the time remaining until a target year
-                                    from the current date.</p>
-                                <a href="https://seraj-countdowm-timer.netlify.app/" target="_blank"
-                                    class="link-custom">View</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
-                        <div class="card-custom rounded-4 bg-base shadow-effect">
-                            <div class="card-custom-image rounded-4">
-                                <img class="rounded-4" src="./assets/images/project-7.png" alt="">
-                            </div>
-                            <div class="card-custom-content p-4">
-                                <h4>Stop watch</h4>
-                                <p>Crafted real-time stopwatch functionality with immediate stop upon user interaction
-                                    enhancing user experience.</p>
-                                <a href="https://seraj-stopwatch.netlify.app/" target="_blank"
-                                    class="link-custom">View</a>
-                            </div>
-                        </div>
-                    </div>
-
-
-                </div>
-        </section>
-        <!-- //WORK -->
 
         <!-- ABOUT -->
-        <section id="about" class="full-height px-lg-5">
-            <div class="container">
-
-                <div class="row pb-4" data-aos="fade-up">
-                    <div class="col-lg-8">
-                        <h6 class="text-brand">ABOUT</h6>
-                        <h1>My Education & Experience</h1>
+        <section id="about" class="section" aria-labelledby="about-title">
+            <div class="container about-grid">
+                <div class="reveal">
+                    <p class="eyebrow">About</p>
+                    <h2 id="about-title">Practical software, from interface to integration.</h2>
+                    <div class="prose">
+                        <p>I'm a Software Developer and Information Technology graduate from Oulu University of
+                            Applied Sciences. I enjoy building practical software solutions, from full-stack
+                            applications and backend services to API integrations and data-driven systems.</p>
+                        <p>My experience includes working on production software, developing applications and
+                            integrating external data sources. I'm particularly interested in the intersection of
+                            software engineering, artificial intelligence, intelligent systems and industrial
+                            digitalization.</p>
+                        <p>I enjoy solving technical problems, exploring new technologies and turning ideas into
+                            working products.</p>
                     </div>
                 </div>
-
-                <div class="row gy-5">
-                    <div class="col-lg-6">
-
-                        <h3 class="mb-4" data-aos="fade-up" data-aos-delay="300">Education</h3>
-                        <div class="row gy-4">
-
-                            <div class="col-12" data-aos="fade-up" data-aos-delay="600">
-                                <div class="bg-base p-4 rounded-4 shadow-effect">
-                                    <h4>Bachelor's of Engineering in Information Technology</h4>
-                                    <p class="text-brand mb-2">Oulu University of Applied Sciences, Finland <br> (2023 -
-                                        2026)</p>
-                                    <p class="mb-2">Grade: 4.73/5</p>
-                                    <p class="mb-0"><strong>Bachelor's Thesis:</strong> <a
-                                            href="https://urn.fi/URN:NBN:fi:amk-2026082026406" target="_blank"
-                                            rel="noopener" class="link-custom">Anomaly Detection in Environmental
-                                            Time-Series Data with LLM-Assisted Interpretation for Forest Fire Early
-                                            Warning</a>.</p>
-                                </div>
-                            </div>
-
-                            <div class="col-12" data-aos="fade-up" data-aos-delay="600">
-                                <div class="bg-base p-4 rounded-4 shadow-effect">
-                                    <h4>Qt;Athon 2025 Finalist</h4>
-                                    <p class="text-brand mb-2">Qt Group <br> (2025)</p>
-                                    <p class="mb-0">Reached the finals of an international student coding competition
-                                        with multiple development rounds.</p>
-                                </div>
-                            </div>
-
-                            <div class="col-12" data-aos="fade-up" data-aos-delay="600">
-                                <div class="bg-base p-4 rounded-4 shadow-effect">
-                                    <h4>High School Diploma in Computer Science</h4>
-                                    <p class="text-brand mb-2">Himalayan Secondary School, Nepal <br> (2020 - 2022)</p>
-                                    <p class="mb-0">GPA: 3.57 (scale: 0-4)</p>
-                                </div>
-                            </div>
-
-                            <div class="col-12" data-aos="fade-up" data-aos-delay="600">
-                                <div class="bg-base p-4 rounded-4 shadow-effect">
-                                    <h4>Secondary Education Examination</h4>
-                                    <p class="text-brand mb-2">Vidhya Sadan Secondary School, Nepal <br> (2020)</p>
-                                    <p class="mb-0">GPA: 3.90 (scale: 0-4)</p>
-                                </div>
-                            </div>
-
-                        </div>
-
+                <dl class="facts reveal">
+                    <div class="fact">
+                        <dt>Degree</dt>
+                        <dd>Bachelor of Engineering, Information Technology</dd>
                     </div>
-
-                    <div class="col-lg-6">
-
-                        <h3 class="mb-4" data-aos="fade-up" data-aos-delay="300">Experience</h3>
-                        <div class="row gy-4">
-
-                            <div class="col-12" data-aos="fade-up" data-aos-delay="300">
-                                <div class="bg-base p-4 rounded-4 shadow-effect">
-                                    <h4>Software Developer Intern</h4>
-                                    <p class="text-brand mb-2">Haltian, Finland<br> (Mar 2026 - May 2026)</p>
-                                    <p class="mb-0">
-                                    <ul>
-                                        <li>Investigated recurring backup failures in Nextcloud Collectives, tracing root causes in a live production environment.</li>
-                                        <li>Researched and evaluated possible fixes for the backup issue in collaboration with the team.</li>
-                                    </ul>
-                                    </p>
-                                </div>
-                            </div>
-
-                            <div class="col-12" data-aos="fade-up" data-aos-delay="450">
-                                <div class="bg-base p-4 rounded-4 shadow-effect">
-                                    <h4>Full-Stack Developer</h4>
-                                    <p class="text-brand mb-2">Wasala Oy, Finland<br> (Jan 2026 - Mar 2026)</p>
-                                    <p class="mb-0">
-                                    <ul>
-                                        <li>Built Autotori, a React web app that compares second-hand vehicle listings from dealers across Finland.</li>
-                                        <li>Wrote Node.js backend services to fetch live inventory data from partner dealers, including Kamux and Saka.</li>
-                                    </ul>
-                                    </p>
-                                </div>
-                            </div>
-
-                            <div class="col-12" data-aos="fade-up" data-aos-delay="600">
-                                <div class="bg-base p-4 rounded-4 shadow-effect">
-                                    <h4>Full-Stack Developer</h4>
-                                    <p class="text-brand mb-2">The Zimba Company Oy, Finland<br> (Oct 2025 - Dec 2025)</p>
-                                    <p class="mb-0">
-                                    <ul>
-                                        <li>Developed a cross-platform mobile application using React Native and Expo.</li>
-                                        <li>Contributed across the full stack, building both front-end features and back-end services.</li>
-                                        <li>Designed and implemented RESTful APIs using Node.js and Express.</li>
-                                        <li>Worked with PostgreSQL for data storage, queries, and integration with the backend.</li>
-                                        <li>Built intuitive user interfaces and application logic to ensure smooth performance across platforms.</li>
-                                        <li>Collaborated closely with the team and used Git for version control and code reviews.</li>
-                                    </ul>
-                                    </p>
-                                </div>
-                            </div>
-
-                        </div>
-
+                    <div class="fact">
+                        <dt>University</dt>
+                        <dd>Oulu University of Applied Sciences (OAMK)</dd>
                     </div>
-
-                </div>
-
+                    <div class="fact">
+                        <dt>Grade</dt>
+                        <dd>4.73 / 5</dd>
+                    </div>
+                    <div class="fact">
+                        <dt>Location</dt>
+                        <dd>Oulu, Finland</dd>
+                    </div>
+                    <div class="fact">
+                        <dt>Achievement</dt>
+                        <dd>Qt;Athon 2025 Finalist — Qt Group</dd>
+                    </div>
+                </dl>
             </div>
         </section>
-        <!-- //ABOUT -->
 
-
-
-        <!-- BLOG -->
-        <section id="blog" class="full-height px-lg-5">
+        <!-- PROJECTS -->
+        <section id="projects" class="section section-alt" aria-labelledby="projects-title">
             <div class="container">
-
-                <div class="row pb-4" data-aos="fade-up">
-                    <div class="col-lg-8">
-                        <h6 class="text-brand">BLOG</h6>
-                        <h1>My BLog Posts</h1>
-                    </div>
+                <div class="section-head reveal">
+                    <p class="eyebrow">Projects</p>
+                    <h2 id="projects-title">Featured work</h2>
+                    <p class="section-intro">Professional, academic and team projects covering full-stack
+                        development, API integration, real-time monitoring and data analysis.</p>
                 </div>
 
-                <div class="row gy-4">
+                <div class="projects">
 
-                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
-                        <div class="card-custom rounded-4 bg-base shadow-effect">
-                            <div class="card-custom-image rounded-4">
-                                <img class="rounded-4" src="./assets/images/farmconnect.png" alt="farmconnect ">
-                            </div>
-                            <div class="card-custom-content p-4">
-                                <p class="text-brand mb-2">20 Mar 2024</p>
-                                <h5 class="mb-4">Empowering Nepalese Farmers: Introducing FarmConnect Nepal.</h5>
-                                <a href="https://dev.to/shekh_seraj/empowering-nepalese-farmers-introducing-farmconnect-nepal-7ab"
-                                    class="link-custom">Read More</a>
-                            </div>
-                        </div>
-                    </div>
-
-
-                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="600">
-                        <div class="card-custom rounded-4 bg-base shadow-effect">
-                            <div class="card-custom-image rounded-4">
-                                <img class="rounded-4" src="./assets/images/blog-post-3.jpg" alt="">
-                            </div>
-                            <div class="card-custom-content p-4">
-                                <p class="text-brand mb-2">14 Apr, 2024</p>
-                                <h5 class="mb-4">How to design a responsive website using HTML, CSS and bootstrap</h5>
-                                <a href="#" class="link-custom">Read More</a>
+                    <!-- AUTOTORI -->
+                    <article class="project project-lead reveal" aria-labelledby="p-autotori">
+                        <div class="project-media project-media-diagram" aria-hidden="true">
+                            <div class="diagram">
+                                <div class="node node-accent">React UI</div>
+                                <div class="edge"></div>
+                                <div class="node">Node.js services</div>
+                                <div class="edge"></div>
+                                <div class="node-group">
+                                    <div class="node node-muted">Kamux</div>
+                                    <div class="node node-muted">Saka</div>
+                                    <div class="node node-muted">Other dealers</div>
+                                </div>
                             </div>
                         </div>
-                    </div>
+                        <div class="project-body">
+                            <p class="project-role">Full-Stack Developer · Wasala Oy · 2026</p>
+                            <h3 id="p-autotori">Autotori</h3>
+                            <p>A React application for comparing second-hand vehicle listings from dealers across
+                                Finland, backed by Node.js services that retrieve live inventory data from external
+                                dealer sources.</p>
+                            <ul class="tags" aria-label="Technologies">
+                                <li>React</li><li>Node.js</li><li>External APIs</li><li>Data handling</li><li>Full-stack</li>
+                            </ul>
+                            <details class="case">
+                                <summary>View details <svg class="icon" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+                                <div class="case-body">
+                                    <h4>Overview</h4>
+                                    <p>Buyers looking for a used car in Finland have to search many dealer sites
+                                        separately. Autotori brings listings from multiple dealers into one place so
+                                        they can be compared side by side.</p>
+                                    <h4>Architecture</h4>
+                                    <p class="arch" aria-label="Architecture">React frontend → Node.js backend
+                                        services → external dealer inventory data (including Kamux and Saka) →
+                                        normalised listings displayed in the UI</p>
+                                    <h4>My contributions</h4>
+                                    <ul>
+                                        <li>Developed the React application.</li>
+                                        <li>Built Node.js backend services.</li>
+                                        <li>Integrated external dealer inventory data, working with data from Kamux
+                                            and Saka.</li>
+                                        <li>Developed functionality to retrieve and display live vehicle inventory
+                                            information.</li>
+                                    </ul>
+                                    <p class="case-note">Commercial project — source code and live URL are not
+                                        public.</p>
+                                </div>
+                            </details>
+                        </div>
+                    </article>
 
+                    <!-- THESIS -->
+                    <article class="project reveal" aria-labelledby="p-thesis">
+                        <div class="project-media project-media-thesis" aria-hidden="true">
+                            <svg viewBox="0 0 400 200" class="ts-chart" preserveAspectRatio="none">
+                                <polyline fill="none" stroke="currentColor" stroke-width="2.5"
+                                    points="0,130 25,124 50,132 75,120 100,126 125,118 150,128 175,121 200,125 225,119 250,60 262,40 275,118 300,124 325,116 350,122 375,117 400,121" />
+                                <circle cx="262" cy="40" r="9" class="ts-anomaly" />
+                            </svg>
+                            <span class="media-label">Bachelor's thesis · 2026</span>
+                        </div>
+                        <div class="project-body">
+                            <p class="project-role">Bachelor's Thesis · OAMK · 2026</p>
+                            <h3 id="p-thesis">Anomaly Detection in Environmental Time-Series Data with LLM-Assisted
+                                Interpretation for Forest Fire Early Warning</h3>
+                            <p>My Bachelor of Engineering thesis on detecting anomalies in environmental time-series
+                                data, using a large language model to help interpret detected anomalies in the
+                                context of forest fire early warning.</p>
+                            <ul class="tags" aria-label="Topics">
+                                <li>Time-series data</li><li>Anomaly detection</li><li>LLM-assisted interpretation</li><li>Python</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="https://www.theseus.fi/handle/10024/929854" target="_blank" rel="noopener"
+                                    class="link-arrow">Read the thesis on Theseus
+                                    <svg class="icon" aria-hidden="true"><use href="#i-external" /></svg></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- HELIOS -->
+                    <article class="project reveal" aria-labelledby="p-helios">
+                        <div class="project-media">
+                            <img src="./assets/images/helios.webp" srcset="./assets/images/helios-640.webp 640w, ./assets/images/helios.webp 1200w" sizes="(max-width: 860px) 100vw, 540px" width="1200" height="629" loading="lazy"
+                                decoding="async"
+                                alt="Helios telemetry dashboard showing oxygen, carbon dioxide and power gauges with suit temperature and integrity status">
+                        </div>
+                        <div class="project-body">
+                            <p class="project-role">Team project · Python &amp; Qt</p>
+                            <h3 id="p-helios">Helios — Suit Monitoring System</h3>
+                            <p>A spacesuit telemetry monitoring and mission management desktop application. It
+                                shows real-time suit vitals, tracks mission tasks and raises safety alerts, with
+                                telemetry exchanged over MQTT.</p>
+                            <ul class="tags" aria-label="Technologies">
+                                <li>Python</li><li>PySide6</li><li>Qt / QML</li><li>MQTT</li>
+                            </ul>
+                            <details class="case">
+                                <summary>View details <svg class="icon" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+                                <div class="case-body">
+                                    <h4>Features</h4>
+                                    <ul>
+                                        <li>Real-time vitals: oxygen, CO₂, battery, internal/external temperature
+                                            and suit leak detection, shown on gauge dashboards.</li>
+                                        <li>Safety alerts with audio warnings and alert history.</li>
+                                        <li>Mission planning with tasks, start/pause/resume and elapsed time.</li>
+                                        <li>Suit simulator that generates telemetry, including emergency scenarios.
+                                        </li>
+                                    </ul>
+                                    <h4>Architecture</h4>
+                                    <p class="arch">Suit simulator → MQTT broker (telemetry, mission commands,
+                                        mission state topics) → Python / PySide6 backend (telemetry, missions,
+                                        alert manager) → QML / Qt Quick interface</p>
+                                </div>
+                            </details>
+                            <div class="project-links">
+                                <a href="https://github.com/suheda-snr/helios_sms" target="_blank" rel="noopener"
+                                    class="link-arrow"><svg class="icon" aria-hidden="true"><use href="#i-github" /></svg>
+                                    Source code</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- NORDFLIX -->
+                    <article class="project reveal" aria-labelledby="p-nordflix">
+                        <div class="project-media">
+                            <img src="./assets/images/nordflix.webp" srcset="./assets/images/nordflix-640.webp 640w, ./assets/images/nordflix.webp 1200w" sizes="(max-width: 860px) 100vw, 540px" width="1200" height="547" loading="lazy"
+                                decoding="async" alt="NordFlix home page with a search bar for movies and TV series">
+                        </div>
+                        <div class="project-body">
+                            <p class="project-role">Team project · Full-stack web</p>
+                            <h3 id="p-nordflix">NordFlix</h3>
+                            <p>A web application for discovering movies and TV series, with search, cinema
+                                showtimes, reviews, favourites and user groups. It integrates the TMDB and Finnkino
+                                APIs.</p>
+                            <ul class="tags" aria-label="Technologies">
+                                <li>React</li><li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>Azure</li>
+                            </ul>
+                            <details class="case">
+                                <summary>View details <svg class="icon" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+                                <div class="case-body">
+                                    <h4>Features</h4>
+                                    <ul>
+                                        <li>Search via TMDB, with detail pages including cast and crew.</li>
+                                        <li>Finnkino showtimes, filterable by location, date or cinema.</li>
+                                        <li>User accounts, reviews, shareable favourites lists.</li>
+                                        <li>Groups: create, join and leave groups and share movies within them.</li>
+                                    </ul>
+                                    <h4>Architecture</h4>
+                                    <p class="arch">React frontend (Azure Static Web Apps) → Express / Node.js REST
+                                        backend (Render) → PostgreSQL (Supabase), plus TMDB and Finnkino APIs</p>
+                                    <h4>My contribution</h4>
+                                    <p>Seven-person student team. I was responsible for the Groups feature.</p>
+                                </div>
+                            </details>
+                            <div class="project-links">
+                                <a href="https://green-bay-0f0301810.4.azurestaticapps.net/" target="_blank"
+                                    rel="noopener" class="link-arrow">Live demo
+                                    <svg class="icon" aria-hidden="true"><use href="#i-external" /></svg></a>
+                                <a href="https://github.com/AWA-Project-Group-1/MovieApp-Group-1" target="_blank"
+                                    rel="noopener" class="link-arrow"><svg class="icon" aria-hidden="true"><use href="#i-github" /></svg>
+                                    Source code</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- CLEANSYNC -->
+                    <article class="project reveal" aria-labelledby="p-cleansync">
+                        <div class="project-media">
+                            <img src="./assets/images/cleansync.webp" srcset="./assets/images/cleansync-640.webp 640w, ./assets/images/cleansync.webp 1200w" sizes="(max-width: 860px) 100vw, 540px" width="1200" height="620" loading="lazy"
+                                decoding="async" alt="CleanSync Android app login screen with email and Google sign-in">
+                        </div>
+                        <div class="project-body">
+                            <p class="project-role">Team project · Android</p>
+                            <h3 id="p-cleansync">CleanSync</h3>
+                            <p>An Android application built with Kotlin and Jetpack Compose, covering
+                                authentication, profile management, booking, notifications and light/dark themes.
+                            </p>
+                            <ul class="tags" aria-label="Technologies">
+                                <li>Kotlin</li><li>Jetpack Compose</li><li>Firebase</li><li>WorkManager</li>
+                            </ul>
+                            <details class="case">
+                                <summary>View details <svg class="icon" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+                                <div class="case-body">
+                                    <h4>Features</h4>
+                                    <ul>
+                                        <li>Email/password and Google sign-in with Firebase Authentication.</li>
+                                        <li>Profile management with profile pictures stored in Firebase Storage.
+                                        </li>
+                                        <li>Notifications scheduled with WorkManager.</li>
+                                        <li>Change password, account deletion and Material 3 light/dark theming.
+                                        </li>
+                                    </ul>
+                                    <h4>Structure</h4>
+                                    <p class="arch">Compose UI screens → navigation → repositories and services →
+                                        Firebase Auth / Storage</p>
+                                    <p>Built by a three-person student team (Mobile Development Project, Group 22).
+                                    </p>
+                                </div>
+                            </details>
+                            <div class="project-links">
+                                <a href="https://github.com/Mobile-Development-Project-Group-22/CleanSync"
+                                    target="_blank" rel="noopener" class="link-arrow"><svg class="icon" aria-hidden="true"><use href="#i-github" /></svg>
+                                    Source code</a>
+                            </div>
+                        </div>
+                    </article>
                 </div>
 
+                <!-- OTHER WORK -->
+                <div class="other reveal">
+                    <h3 class="other-title">More projects &amp; writing</h3>
+                    <ul class="other-list">
+                        <li>
+                            <a href="https://github.com/Seraj-Shekh/Project-Ostaa" target="_blank" rel="noopener">
+                                <span class="other-name">Ostaa — second-hand marketplace</span>
+                                <span class="other-desc">E-commerce site for buying and selling used items. Node.js,
+                                    PostgreSQL, EJS.</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://dev.to/shekh_seraj/empowering-nepalese-farmers-introducing-farmconnect-nepal-7ab"
+                                target="_blank" rel="noopener">
+                                <span class="other-name">Article: Empowering Nepalese Farmers — FarmConnect Nepal</span>
+                                <span class="other-desc">Published on DEV, March 2024.</span>
+                            </a>
+                        </li>
+                        <li class="other-mini">
+                            <span class="other-name">Early JavaScript projects</span>
+                            <span class="other-desc">
+                                <a href="https://seraj-tic-tac-toe.netlify.app/" target="_blank" rel="noopener">Tic Tac Toe</a> ·
+                                <a href="https://seraj-rock-paper-scissors-game.netlify.app/" target="_blank" rel="noopener">Rock Paper Scissors</a> ·
+                                <a href="https://seraj-calculator.netlify.app/" target="_blank" rel="noopener">Calculator</a> ·
+                                <a href="https://seraj-number-guessing-game.netlify.app/" target="_blank" rel="noopener">Number Guessing</a> ·
+                                <a href="https://seraj-countdowm-timer.netlify.app/" target="_blank" rel="noopener">Countdown Timer</a> ·
+                                <a href="https://seraj-stopwatch.netlify.app/" target="_blank" rel="noopener">Stopwatch</a>
+                            </span>
+                        </li>
+                    </ul>
+                </div>
             </div>
         </section>
-        <!-- //BLOG -->
+
+        <!-- SYSTEMS, DATA & AI -->
+        <section id="systems" class="section section-dark" aria-labelledby="systems-title">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow eyebrow-light">Focus areas</p>
+                    <h2 id="systems-title">Systems, Data &amp; AI</h2>
+                    <p class="section-intro">I am interested in building software solutions that connect
+                        applications, systems, data and intelligent technologies.</p>
+                </div>
+                <div class="pillars">
+                    <div class="pillar reveal">
+                        <svg class="icon icon-lg" aria-hidden="true"><use href="#i-code" /></svg>
+                        <h3>Software Engineering</h3>
+                        <p>Python, JavaScript, TypeScript, React, Next.js, Node.js, Express, FastAPI, REST APIs.</p>
+                    </div>
+                    <div class="pillar reveal">
+                        <svg class="icon icon-lg" aria-hidden="true"><use href="#i-chart" /></svg>
+                        <h3>AI &amp; Data</h3>
+                        <p>LLM-assisted interpretation, anomaly detection, time-series data, AI-assisted development,
+                            data analysis.</p>
+                    </div>
+                    <div class="pillar reveal">
+                        <svg class="icon icon-lg" aria-hidden="true"><use href="#i-plug" /></svg>
+                        <h3>System Integration</h3>
+                        <p>REST API integrations, external data sources, backend services, MQTT messaging, PostgreSQL,
+                            MySQL, SQLite.</p>
+                    </div>
+                    <div class="pillar reveal">
+                        <svg class="icon icon-lg" aria-hidden="true"><use href="#i-cpu" /></svg>
+                        <h3>Embedded Systems</h3>
+                        <p>ESP32, Raspberry Pi, MicroPython, hardware/software integration.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE & EDUCATION -->
+        <section id="experience" class="section" aria-labelledby="experience-title">
+            <div class="container exp-grid">
+                <div>
+                    <div class="section-head reveal">
+                        <p class="eyebrow">Experience</p>
+                        <h2 id="experience-title">Work experience</h2>
+                    </div>
+                    <ol class="timeline">
+                        <li class="tl-item reveal">
+                            <div class="tl-head">
+                                <h3>Software Developer Intern</h3>
+                                <time>Mar 2026 – May 2026</time>
+                            </div>
+                            <p class="tl-org">Haltian · Oulu, Finland</p>
+                            <ul>
+                                <li>Investigated recurring backup failures in Nextcloud Collectives within a live
+                                    production environment.</li>
+                                <li>Researched and evaluated technical fixes in collaboration with the development
+                                    team.</li>
+                                <li>Worked on understanding system behaviour and identifying root causes.</li>
+                            </ul>
+                        </li>
+                        <li class="tl-item reveal">
+                            <div class="tl-head">
+                                <h3>Full-Stack Developer</h3>
+                                <time>Jan 2026 – Mar 2026</time>
+                            </div>
+                            <p class="tl-org">Wasala Oy · Oulu, Finland</p>
+                            <ul>
+                                <li>Developed Autotori, a React application for comparing second-hand vehicle
+                                    listings from dealers across Finland.</li>
+                                <li>Built Node.js backend services integrating live inventory data from external
+                                    dealer APIs, including Kamux and Saka.</li>
+                            </ul>
+                        </li>
+                        <li class="tl-item reveal">
+                            <div class="tl-head">
+                                <h3>Full-Stack Developer</h3>
+                                <time>Oct 2025 – Dec 2025</time>
+                            </div>
+                            <p class="tl-org">The Zimba Company Oy · Oulu, Finland</p>
+                            <ul>
+                                <li>Developed a cross-platform iOS and Android application using React Native and
+                                    Expo.</li>
+                                <li>Designed and implemented RESTful backend services using Node.js and Express.</li>
+                            </ul>
+                        </li>
+                    </ol>
+                </div>
+
+                <div>
+                    <div class="section-head reveal">
+                        <p class="eyebrow">Education</p>
+                        <h2>Education &amp; achievements</h2>
+                    </div>
+                    <div class="edu-card reveal">
+                        <svg class="icon icon-lg" aria-hidden="true"><use href="#i-cap" /></svg>
+                        <div>
+                            <h3>Bachelor of Engineering, Information Technology</h3>
+                            <p class="tl-org">Oulu University of Applied Sciences (OAMK) · 2023 – 2026</p>
+                            <p>Grade: <strong>4.73 / 5</strong></p>
+                            <p>Thesis: <a href="https://www.theseus.fi/handle/10024/929854" target="_blank"
+                                    rel="noopener">Anomaly Detection in Environmental Time-Series Data with
+                                    LLM-Assisted Interpretation for Forest Fire Early Warning</a></p>
+                        </div>
+                    </div>
+                    <div class="edu-card reveal">
+                        <svg class="icon icon-lg" aria-hidden="true"><use href="#i-award" /></svg>
+                        <div>
+                            <h3>Qt;Athon 2025 Finalist</h3>
+                            <p class="tl-org">Qt Group · 2025</p>
+                            <p>Reached the finals of an international student coding competition with multiple
+                                development rounds.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills" class="section section-alt" aria-labelledby="skills-title">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">Skills</p>
+                    <h2 id="skills-title">Technical toolkit</h2>
+                </div>
+                <dl class="skills reveal">
+                    <div class="skill-row">
+                        <dt>Languages</dt>
+                        <dd><ul class="tags"><li>Python</li><li>JavaScript</li><li>TypeScript</li><li>Java</li><li>Kotlin</li><li>MicroPython</li><li>SQL</li><li>HTML</li><li>CSS</li><li>QML / XML</li></ul></dd>
+                    </div>
+                    <div class="skill-row">
+                        <dt>Frontend &amp; mobile</dt>
+                        <dd><ul class="tags"><li>React</li><li>Next.js</li><li>React Native</li><li>Expo</li><li>Jetpack Compose</li><li>Qt Quick</li></ul></dd>
+                    </div>
+                    <div class="skill-row">
+                        <dt>Backend</dt>
+                        <dd><ul class="tags"><li>Node.js</li><li>Express.js</li><li>FastAPI</li><li>REST APIs</li></ul></dd>
+                    </div>
+                    <div class="skill-row">
+                        <dt>Databases</dt>
+                        <dd><ul class="tags"><li>PostgreSQL</li><li>MySQL</li><li>SQLite</li></ul></dd>
+                    </div>
+                    <div class="skill-row">
+                        <dt>Cloud &amp; DevOps</dt>
+                        <dd><ul class="tags"><li>Microsoft Azure</li><li>Docker</li><li>Git</li><li>Linux</li></ul></dd>
+                    </div>
+                    <div class="skill-row">
+                        <dt>AI &amp; data</dt>
+                        <dd><ul class="tags"><li>LLM-assisted interpretation</li><li>Anomaly detection</li><li>Time-series data</li></ul></dd>
+                    </div>
+                    <div class="skill-row">
+                        <dt>Hardware &amp; tools</dt>
+                        <dd><ul class="tags"><li>ESP32</li><li>Raspberry Pi</li><li>Wireshark</li></ul></dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section id="services" class="section services" aria-labelledby="services-title">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">Freelance services</p>
+                    <h2 id="services-title">Need software built for your business?</h2>
+                    <p class="section-intro">I help businesses turn ideas into practical digital solutions, from
+                        professional websites and custom web applications to backend systems and API integrations.</p>
+                </div>
+                <div class="service-grid">
+                    <div class="service reveal">
+                        <svg class="icon icon-lg" aria-hidden="true"><use href="#i-globe" /></svg>
+                        <h3>Website Development</h3>
+                        <ul>
+                            <li>Business websites</li>
+                            <li>Responsive websites</li>
+                            <li>Landing pages</li>
+                            <li>Portfolio websites</li>
+                            <li>Website redesigns</li>
+                        </ul>
+                    </div>
+                    <div class="service reveal">
+                        <svg class="icon icon-lg" aria-hidden="true"><use href="#i-layout" /></svg>
+                        <h3>Custom Web Applications</h3>
+                        <ul>
+                            <li>Business management systems</li>
+                            <li>Dashboards</li>
+                            <li>Admin panels</li>
+                            <li>Internal tools</li>
+                            <li>Workflow applications</li>
+                        </ul>
+                    </div>
+                    <div class="service reveal">
+                        <svg class="icon icon-lg" aria-hidden="true"><use href="#i-server" /></svg>
+                        <h3>Backend &amp; API Development</h3>
+                        <ul>
+                            <li>REST API development</li>
+                            <li>Third-party integrations</li>
+                            <li>Database design</li>
+                            <li>Backend architecture</li>
+                            <li>System integrations</li>
+                        </ul>
+                    </div>
+                    <div class="service reveal">
+                        <svg class="icon icon-lg" aria-hidden="true"><use href="#i-spark" /></svg>
+                        <h3>AI &amp; Automation</h3>
+                        <ul>
+                            <li>AI-powered features</li>
+                            <li>LLM integrations</li>
+                            <li>Workflow automation</li>
+                            <li>Data-driven applications</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="services-cta reveal">
+                    <p>Have a project in mind? Let's discuss it.</p>
+                    <a href="#contact" class="btn btn-primary">Start a conversation
+                        <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg></a>
+                </div>
+            </div>
+        </section>
 
         <!-- CONTACT -->
-        <!-- CONTACT -->
-        <section id="contact" class="full-height px-lg-5">
-            <div class="container">
-                <div class="row justify-content-center text-center">
-                    <div class="col-lg-8 pb-4" data-aos="fade-up">
-                        <h6 class="text-brand">CONTACT</h6>
-                        <h1>Interested in working together? Let's talk</h1>
-                    </div>
-                    <div class="col-lg-8" data-aos="fade-up" data-aos-delay="300">
-                        <form action="https://api.web3forms.com/submit" method="POST" class="row g-lg-3 gy-3">
-                            <!-- Hidden field for access key -->
-                            <input type="hidden" name="access_key" value="e2d782a6-0ee9-4e84-b7b6-1a66c2c5bc19">
-
-                            <div class="form-group col-md-6">
-                                <input type="text" class="form-control" name="name" placeholder="Enter your name"
-                                    required>
-                            </div>
-                            <div class="form-group col-md-6">
-                                <input type="email" class="form-control" name="email" placeholder="Enter your email"
-                                    required>
-                            </div>
-                            <div class="form-group col-12">
-                                <input type="text" class="form-control" name="subject" placeholder="Enter subject"
-                                    required>
-                            </div>
-                            <div class="form-group col-12">
-                                <textarea name="message" rows="4" class="form-control" placeholder="Enter your message"
-                                    required></textarea>
-                            </div>
-                            <div class="form-group col-12 d-grid">
-                                <button type="submit" class="btn btn-brand">Contact me</button>
-                            </div>
-                        </form>
-                    </div>
+        <section id="contact" class="section section-dark" aria-labelledby="contact-title">
+            <div class="container contact-grid">
+                <div class="reveal">
+                    <p class="eyebrow eyebrow-light">Contact</p>
+                    <h2 id="contact-title">Let's build something together.</h2>
+                    <p class="contact-lead">Whether you're looking for a software developer, have an interesting
+                        engineering opportunity or need a custom digital solution for your business, I'd be happy
+                        to connect.</p>
+                    <ul class="contact-list">
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-mail" /></svg>
+                            <a href="mailto:shekhseraj1436@gmail.com">shekhseraj1436@gmail.com</a></li>
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-phone" /></svg>
+                            <a href="tel:+358417269187">+358 41 726 9187</a></li>
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-pin" /></svg> Oulu, Finland</li>
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-linkedin" /></svg>
+                            <a href="https://www.linkedin.com/in/seraj-shekh/" target="_blank"
+                                rel="noopener">linkedin.com/in/seraj-shekh</a></li>
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-github" /></svg>
+                            <a href="https://github.com/Seraj-Shekh" target="_blank"
+                                rel="noopener">github.com/Seraj-Shekh</a></li>
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-globe" /></svg>
+                            <a href="https://serajshekh.com/">serajshekh.com</a></li>
+                    </ul>
                 </div>
+
+                <form class="contact-form reveal" id="contact-form" action="https://api.web3forms.com/submit"
+                    method="POST" novalidate>
+                    <!-- Web3Forms public access key (designed to be exposed; it only allows sending to the owner's inbox) -->
+                    <input type="hidden" name="access_key" value="e2d782a6-0ee9-4e84-b7b6-1a66c2c5bc19">
+                    <input type="hidden" name="from_name" value="serajshekh.com contact form">
+                    <!-- Honeypot spam protection -->
+                    <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off"
+                        aria-hidden="true">
+
+                    <div class="field">
+                        <label for="cf-name">Name</label>
+                        <input id="cf-name" type="text" name="name" autocomplete="name" required maxlength="100">
+                        <p class="field-error" id="cf-name-err" aria-live="polite"></p>
+                    </div>
+                    <div class="field">
+                        <label for="cf-email">Email</label>
+                        <input id="cf-email" type="email" name="email" autocomplete="email" required
+                            maxlength="200">
+                        <p class="field-error" id="cf-email-err" aria-live="polite"></p>
+                    </div>
+                    <div class="field field-full">
+                        <label for="cf-subject">Subject</label>
+                        <input id="cf-subject" type="text" name="subject" required maxlength="150">
+                        <p class="field-error" id="cf-subject-err" aria-live="polite"></p>
+                    </div>
+                    <div class="field field-full">
+                        <label for="cf-message">Message</label>
+                        <textarea id="cf-message" name="message" rows="5" required minlength="10"
+                            maxlength="5000"></textarea>
+                        <p class="field-error" id="cf-message-err" aria-live="polite"></p>
+                    </div>
+                    <div class="field-full form-actions">
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <span class="btn-label">Send message</span>
+                            <span class="spinner" aria-hidden="true"></span>
+                        </button>
+                        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                    </div>
+                </form>
             </div>
         </section>
 
+    </main>
 
-        <!-- //CONTACT -->
-
-        <!-- FOOTER -->
-        <footer class="py-5 px-lg-5">
-            <div class="container">
-                <div class="row gy-4 justify-content-between">
-                    <h4>Seraj Shekh</h4>
-                    <p class="mt-0">© 2026 All rights reserved.</p>
-                    <div class="col mt-0">
-                        <div class="social-icons">
-                            <a href="https://github.com/Seraj-Shekh"><i class="lab la-github"></i></a>
-                            <a href="https://www.linkedin.com/in/seraj-shekh-2a9667290/"><i
-                                    class="lab la-linkedin"></i></a>
-                            <a href="https://www.facebook.com/SS.SerajShekh"><i class="lab la-facebook"></i></a>
-                            <a href="mailto: shekhseraj1436@gmail.com"><i class="las la-envelope"></i></a>
-
-
-
-                        </div>
-                    </div>
-                </div>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© <span id="year">2026</span> Seraj Shekh · Software Developer, Oulu, Finland</p>
+            <div class="footer-links">
+                <a href="https://github.com/Seraj-Shekh" target="_blank" rel="noopener" aria-label="GitHub"><svg
+                        class="icon" aria-hidden="true"><use href="#i-github" /></svg></a>
+                <a href="https://www.linkedin.com/in/seraj-shekh/" target="_blank" rel="noopener"
+                    aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin" /></svg></a>
+                <a href="mailto:shekhseraj1436@gmail.com" aria-label="Email"><svg class="icon"
+                        aria-hidden="true"><use href="#i-mail" /></svg></a>
             </div>
-        </footer>
-        <!-- //FOOTER -->
+        </div>
+    </footer>
 
-    </div>
-    <!-- //CONTENT WRAPPER -->
-
-
-
-    <script src="./assets/js/bootstrap.bundle.min.js"></script>
-    <script src="./assets/js/aos.js"></script>
-    <script src="./assets/js/main.js"></script>
+    <script src="./assets/js/main.js" defer></script>
 </body>
 
 </html>
